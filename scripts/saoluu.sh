@@ -5,7 +5,7 @@ BACKUP="backup"
 LOG="logs/backup.log"
 
 echo "===== CHUONG TRINH SAO LUU ====="
-
+echo "Bat dau qua trinh sao luu du lieu..."
 if [ ! -d "$DATA" ]; then
     echo "Thu muc data khong ton tai!"
     echo "$(date) | SAO LUU THAT BAI" >> "$LOG"
